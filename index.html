@@ -1202,21 +1202,17 @@
 
             <div class="field-group">
               <label for="companyName">Firma Adı</label>
-              <input type="text" id="companyName" name="companyName" placeholder="Örn: Bursa Kalıp ve Makine San. Tic. A.Ş." required>
+              <input type="text" id="companyName" name="companyName" required>
             </div>
 
             <div class="field-group">
               <label for="supportType">İlgilenilen İş Birliği Modeli</label>
-              <select id="supportType" name="supportType">
-                <option value="Ana Sponsorluk (60.000 TL)">Ana Sponsorluk (60.000 TL)</option>
-                <option value="Teknik ve Üretim Sponsorluğu (CNC / 3D Baskı / Malzeme)">Teknik ve Üretim Sponsorluğu (CNC İşleme / Malzeme / 30.000 TL)</option>
-                <option value="Genel Tanışma Toplantısı">Kapsamı görüşmek üzere kısa tanışma toplantısı</option>
-              </select>
+              <input type="text" id="supportType" name="supportType" required>
             </div>
 
             <div class="field-group">
               <label for="meetingNote">Notunuz veya Uygun Gün/Saat (İsteğe Bağlı)</label>
-              <textarea id="meetingNote" name="meetingNote" placeholder="Örn: Önümüzdeki hafta Çarşamba günü fabrikamızda veya çevrim içi görüşebiliriz."></textarea>
+              <textarea id="meetingNote" name="meetingNote"></textarea>
             </div>
 
             <button type="submit" class="btn btn-primary" style="width: 100%;">E-posta Uygulamasında Görüşme Talebini Aç</button>
@@ -1262,16 +1258,18 @@
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         const company = document.getElementById('companyName').value.trim() || 'Kurumsal Firma';
-        const tier = document.getElementById('supportType').value;
+        const tier = document.getElementById('supportType').value.trim();
         const note = document.getElementById('meetingNote').value.trim();
 
         const subject = encodeURIComponent(company + ' | Şahinkaya Fen Lisesi STEM Racing Sponsorluk Görüşmesi');
         const lines = [
           'Merhaba,',
           '',
-          company + ' adına Özel Şahinkaya Fen Lisesi STEM Racing Takımı 2026-2027 sponsorluk dosyanızı inceledik.',
-          'İlgilendiğimiz başlık: ' + tier
+          company + ' adına Özel Şahinkaya Fen Lisesi STEM Racing Takımı 2026-2027 sponsorluk dosyanızı inceledik.'
         ];
+        if (tier) {
+          lines.push('İlgilendiğimiz iş birliği modeli: ' + tier);
+        }
         if (note) {
           lines.push('Notumuz: ' + note);
         }
