@@ -592,6 +592,86 @@
       min-height: 88px;
     }
 
+    .mail-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 22, 25, 0.52);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .mail-modal-backdrop.open {
+      display: flex;
+    }
+
+    .mail-modal {
+      width: 100%;
+      max-width: 480px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+      padding: 24px;
+    }
+
+    .mail-modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+
+    .mail-modal-head h3 {
+      font-size: 18px;
+      color: var(--plum-900);
+      line-height: 1.3;
+    }
+
+    .mail-modal-close {
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+
+    .mail-modal-close:hover {
+      background: var(--bg);
+    }
+
+    .mail-preview {
+      background: var(--bg);
+      border: 1px solid var(--border-soft);
+      border-radius: 6px;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+      word-break: break-word;
+    }
+
+    .mail-preview strong {
+      color: var(--ink);
+    }
+
+    .mail-options {
+      display: grid;
+      gap: 8px;
+    }
+
+    .mail-options .btn {
+      width: 100%;
+      justify-content: flex-start;
+    }
+
     footer {
       background: var(--plum-900);
       color: #D8CBE2;
@@ -1126,7 +1206,7 @@
                 <tr><td><strong>Kampüs ve Şehir</strong></td><td>Academy Kampüs, Bursa</td></tr>
                 <tr><td><strong>Kadro Yapısı</strong></td><td>5 Fen Lisesi Öğrencisi ve 1 Danışman Öğretmen</td></tr>
                 <tr><td><strong>Tasarım Altyapısı</strong></td><td>Autodesk Fusion (3B CAD) ve CFD akış analizi</td></tr>
-                <tr><td><strong>İletişim E-postası</strong></td><td class="mono"><a href="mailto:ilhanbroutin@gmail.com" style="color: var(--plum-700); text-decoration: none;">ilhanbroutin@gmail.com</a></td></tr>
+                <tr><td><strong>İletişim E-postası</strong></td><td class="mono"><a href="#iletisim" class="open-mail-chooser" style="color: var(--plum-700); text-decoration: none;">ilhanbroutin@gmail.com</a></td></tr>
               </tbody>
             </table>
           </div>
@@ -1178,7 +1258,7 @@
               </div>
               <div class="spec-row" style="border-color: var(--border-soft);">
                 <dt style="color: var(--muted);">E-posta</dt>
-                <dd class="mono"><a href="mailto:ilhanbroutin@gmail.com" style="color: var(--plum-700); text-decoration: none;">ilhanbroutin@gmail.com</a></dd>
+                <dd class="mono"><a href="#iletisim" class="open-mail-chooser" style="color: var(--plum-700); text-decoration: none;">ilhanbroutin@gmail.com</a></dd>
               </div>
               <div class="spec-row" style="border-color: var(--border-soft);">
                 <dt style="color: var(--muted);">Takım Yapısı</dt>
@@ -1190,7 +1270,7 @@
               </div>
             </dl>
             <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px;">
-              <a class="btn btn-primary" href="mailto:ilhanbroutin@gmail.com?subject=%C5%9Eahinkaya%20Fen%20Lisesi%20STEM%20Racing%20Sponsorluk%20G%C3%B6r%C3%BC%C5%9Fmesi">E-posta Gönder</a>
+              <button type="button" class="btn btn-primary open-mail-chooser">E-posta Gönder</button>
               <a class="btn btn-outline" href="Sahinkaya_Fen_Lisesi_STEM_Racing_Sponsorluk_Dosyasi.pdf" download>PDF İndir</a>
               <a class="btn btn-outline" href="Sahinkaya_Fen_Lisesi_STEM_Racing_Sponsorluk_Sunumu.pptx" download>PPTX İndir</a>
             </div>
@@ -1198,7 +1278,7 @@
 
           <form class="panel" id="meetingForm">
             <h3 style="font-size: 18px; color: var(--plum-900); margin-bottom: 6px;">Hızlı E-posta Taslağı Oluştur</h3>
-            <p style="font-size: 13.5px; color: var(--muted); margin-bottom: 16px;">Bilgileri seçtiğinizde e-posta uygulamanızda resmi görüşme mesajı hazır olarak açılır.</p>
+            <p style="font-size: 13.5px; color: var(--muted); margin-bottom: 16px;">Bilgileri doldurduğunuzda hangi e-posta uygulamasıyla göndermek istediğinizi seçebilirsiniz.</p>
 
             <div class="field-group">
               <label for="companyName">Firma Adı</label>
@@ -1215,13 +1295,34 @@
               <textarea id="meetingNote" name="meetingNote"></textarea>
             </div>
 
-            <button type="submit" class="btn btn-primary" style="width: 100%;">E-posta Uygulamasında Görüşme Talebini Aç</button>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Göndereceğiniz E-posta Uygulamasını Seçin</button>
             <p id="formFeedback" style="display: none; margin-top: 10px; font-size: 13px; color: var(--plum-700); font-weight: 500;" role="status"></p>
           </form>
         </div>
       </div>
     </section>
   </main>
+
+  <div class="mail-modal-backdrop" id="mailModal" role="dialog" aria-modal="true" aria-labelledby="mailModalTitle" aria-hidden="true">
+    <div class="mail-modal">
+      <div class="mail-modal-head">
+        <h3 id="mailModalTitle">E-postayı hangi uygulama ile göndermek istersiniz?</h3>
+        <button type="button" class="mail-modal-close" id="closeMailModal">Kapat</button>
+      </div>
+      <div class="mail-preview">
+        <div><strong>Alıcı:</strong> <span class="mono">ilhanbroutin@gmail.com</span></div>
+        <div><strong>Konu:</strong> <span id="mailPreviewSubject"></span></div>
+      </div>
+      <div class="mail-options">
+        <a id="optGmail" class="btn btn-primary" target="_blank" rel="noopener">Gmail (Tarayıcı)</a>
+        <a id="optOutlookWeb" class="btn btn-outline" target="_blank" rel="noopener">Outlook Web (Tarayıcı)</a>
+        <a id="optYahoo" class="btn btn-outline" target="_blank" rel="noopener">Yahoo Mail (Tarayıcı)</a>
+        <a id="optDefaultApp" class="btn btn-outline">Cihazdaki Varsayılan E-posta Uygulaması</a>
+        <button type="button" id="optCopyMail" class="btn btn-outline">Alıcı ve Mesajı Panoya Kopyala</button>
+      </div>
+      <p id="copyFeedback" style="display: none; margin-top: 10px; font-size: 13px; color: var(--plum-700); font-weight: 600;" role="status"></p>
+    </div>
+  </div>
 
   <footer>
     <div class="container footer-inner">
@@ -1253,15 +1354,78 @@
         });
       });
 
+      const EMAIL = 'ilhanbroutin@gmail.com';
       const form = document.getElementById('meetingForm');
-      const feedback = document.getElementById('formFeedback');
+      const modal = document.getElementById('mailModal');
+      const closeBtn = document.getElementById('closeMailModal');
+      const previewSubject = document.getElementById('mailPreviewSubject');
+      const optGmail = document.getElementById('optGmail');
+      const optOutlookWeb = document.getElementById('optOutlookWeb');
+      const optYahoo = document.getElementById('optYahoo');
+      const optDefaultApp = document.getElementById('optDefaultApp');
+      const optCopyMail = document.getElementById('optCopyMail');
+      const copyFeedback = document.getElementById('copyFeedback');
+      let currentPlainText = '';
+
+      function openMailChooser(subjectText, bodyText) {
+        const encSub = encodeURIComponent(subjectText);
+        const encBody = encodeURIComponent(bodyText);
+        previewSubject.textContent = subjectText;
+        currentPlainText = 'Alıcı: ' + EMAIL + '\nKonu: ' + subjectText + '\n\n' + bodyText;
+
+        optGmail.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + EMAIL + '&su=' + encSub + '&body=' + encBody;
+        optOutlookWeb.href = 'https://outlook.live.com/mail/0/deeplink/compose?to=' + EMAIL + '&subject=' + encSub + '&body=' + encBody;
+        optYahoo.href = 'https://compose.mail.yahoo.com/?to=' + EMAIL + '&subject=' + encSub + '&body=' + encBody;
+        optDefaultApp.href = 'mailto:' + EMAIL + '?subject=' + encSub + '&body=' + encBody;
+
+        copyFeedback.style.display = 'none';
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+        optGmail.focus();
+      }
+
+      function closeMailChooser() {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+
+      closeBtn.addEventListener('click', closeMailChooser);
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closeMailChooser();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modal.classList.contains('open')) closeMailChooser();
+      });
+
+      optCopyMail.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(currentPlainText).then(function () {
+            copyFeedback.style.display = 'block';
+            copyFeedback.textContent = 'Alıcı adresi ve mesaj panoya kopyalandı.';
+          });
+        } else {
+          copyFeedback.style.display = 'block';
+          copyFeedback.textContent = 'E-posta adresi: ' + EMAIL;
+        }
+      });
+
+      document.querySelectorAll('.open-mail-chooser').forEach(function (el) {
+        el.addEventListener('click', function (e) {
+          e.preventDefault();
+          openMailChooser(
+            'Şahinkaya Fen Lisesi STEM Racing Sponsorluk Görüşmesi',
+            'Merhaba,\n\nÖzel Şahinkaya Fen Lisesi STEM Racing Takımı 2026-2027 sponsorluk dosyanızı inceledik. Kısa bir görüşme için uygun zamanları paylaşmanızı rica ederiz.'
+          );
+        });
+      });
+
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         const company = document.getElementById('companyName').value.trim() || 'Kurumsal Firma';
         const tier = document.getElementById('supportType').value.trim();
         const note = document.getElementById('meetingNote').value.trim();
 
-        const subject = encodeURIComponent(company + ' | Şahinkaya Fen Lisesi STEM Racing Sponsorluk Görüşmesi');
+        const subjectText = company + ' | Şahinkaya Fen Lisesi STEM Racing Sponsorluk Görüşmesi';
         const lines = [
           'Merhaba,',
           '',
@@ -1274,11 +1438,7 @@
           lines.push('Notumuz: ' + note);
         }
         lines.push('', 'Kısa bir görüşme için uygun zamanları paylaşmanızı rica ederiz.');
-        const body = encodeURIComponent(lines.join('\n'));
-
-        feedback.style.display = 'block';
-        feedback.textContent = 'E-posta taslağı ilhanbroutin@gmail.com adresine yönlendiriliyor.';
-        window.location.href = 'mailto:ilhanbroutin@gmail.com?subject=' + subject + '&body=' + body;
+        openMailChooser(subjectText, lines.join('\n'));
       });
     })();
   </script>
