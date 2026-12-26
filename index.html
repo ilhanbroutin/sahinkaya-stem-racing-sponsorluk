@@ -295,6 +295,7 @@
     section.block {
       padding: 56px 0;
       border-bottom: 1px solid var(--border);
+      scroll-margin-top: 76px;
     }
 
     .section-head {
@@ -1425,6 +1426,47 @@
 
   <script>
     (function () {
+      const topbar = document.querySelector('.topbar');
+      let scrollAnimId = null;
+
+      function animateScrollTo(targetY, durationMs) {
+        if (scrollAnimId) cancelAnimationFrame(scrollAnimId);
+        const startY = window.pageYOffset || document.documentElement.scrollTop;
+        const maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+        const destY = Math.min(Math.max(0, targetY), maxScroll);
+        const delta = destY - startY;
+        if (Math.abs(delta) < 2) return;
+
+        const startTime = performance.now();
+        function step(now) {
+          const t = Math.min(1, (now - startTime) / durationMs);
+          const eased = 1 - Math.pow(1 - t, 3);
+          window.scrollTo(0, Math.round(startY + delta * eased));
+          if (t < 1) {
+            scrollAnimId = requestAnimationFrame(step);
+          } else {
+            scrollAnimId = null;
+          }
+        }
+        scrollAnimId = requestAnimationFrame(step);
+      }
+
+      document.querySelectorAll('.nav-links a[href^="#"], .brand-lockup[href^="#"], .hero-actions a[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          const hash = link.getAttribute('href');
+          if (!hash || hash === '#') return;
+          const target = document.querySelector(hash);
+          if (!target) return;
+          e.preventDefault();
+          const offset = topbar ? topbar.offsetHeight + 8 : 76;
+          const y = hash === '#ust' ? 0 : target.getBoundingClientRect().top + window.pageYOffset - offset;
+          animateScrollTo(y, 320);
+          if (history.replaceState) {
+            history.replaceState(null, '', hash);
+          }
+        });
+      });
+
       const buttons = document.querySelectorAll('.zone-btn');
       const frame = document.getElementById('blueprintFrame');
       const tableCols = document.querySelectorAll('#tierTable [data-col]');
