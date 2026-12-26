@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Özel Şahinkaya Fen Lisesi | STEM Racing 2026-2027 Sponsorluk Dosyası</title>
+  <meta name="description" content="Özel Şahinkaya Fen Lisesi STEM Racing Takımı 2026-2027 sezonu kurumsal sponsorluk, CNC üretim iş birliği ve teknik tanıtım sayfası.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F8F9FA;
+      --surface: #FFFFFF;
+      --surface-subtle: #F3ECF7;
+      --plum-900: #23092F;
+      --plum-700: #3D1152;
+      --plum-800: #2E0C3D;
+      --rust-700: #C2410C;
+      --rust-soft: #FFF3ED;
+      --slate-700: #334155;
+      --ink: #141619;
+      --muted: #4B5563;
+      --border: #D5DAE1;
+      --border-soft: #E5E7EB;
+      --ring: #3D1152;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+
+    body {
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .mono {
+      font-family: 'IBM Plex Mono', Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--ring);
+      outline-offset: 2px;
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .topbar-inner {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+    }
+
+    .brand-lockup img {
+      height: 32px;
+      width: auto;
+      display: block;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 26px;
+      background: var(--border);
+    }
+
+    .brand-title {
+      white-space: nowrap;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--plum-900);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+      padding: 6px 4px;
+      white-space: nowrap;
+      transition: color 150ms ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--plum-700);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.2;
+      padding: 11px 18px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+    }
+
+    .btn-primary {
+      background: var(--plum-700);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--plum-900);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: #FFFFFF;
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--plum-900);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--plum-700);
+      background: var(--surface-subtle);
+    }
+
+    .hero {
+      background: var(--plum-900);
+      color: #FFFFFF;
+      border-bottom: 4px solid var(--rust-700);
+      padding: 56px 0 48px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .hero-institution {
+      font-size: 15px;
+      font-weight: 600;
+      color: #DECFE8;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: clamp(28px, 3.4vw, 40px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      margin-bottom: 18px;
+      max-width: 24ch;
+    }
+
+    .hero-lead {
+      font-size: 17px;
+      line-height: 1.6;
+      color: #E2D4EB;
+      max-width: 62ch;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-actions .btn-primary {
+      background: #FFFFFF;
+      color: var(--plum-900);
+    }
+
+    .hero-actions .btn-primary:hover {
+      background: #F3ECF7;
+    }
+
+    .spec-sheet {
+      background: var(--plum-800);
+      border: 1px solid #53226B;
+      border-radius: 6px;
+      padding: 20px 22px;
+    }
+
+    .spec-sheet-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid #4A1E60;
+    }
+
+    .spec-sheet-header span {
+      font-size: 14px;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    .spec-sheet-header img {
+      height: 40px;
+      width: auto;
+    }
+
+    .spec-dl {
+      display: grid;
+      gap: 11px;
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 13.5px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .spec-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .spec-row dt {
+      color: #CBB8D8;
+      font-weight: 500;
+    }
+
+    .spec-row dd {
+      color: #FFFFFF;
+      font-weight: 600;
+      text-align: right;
+    }
+
+    section.block {
+      padding: 56px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+      max-width: 72ch;
+    }
+
+    .section-head h2 {
+      font-size: 26px;
+      line-height: 1.25;
+      font-weight: 700;
+      color: var(--plum-900);
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .split-2 {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 24px;
+    }
+
+    .prose p + p {
+      margin-top: 14px;
+    }
+
+    .prose p {
+      max-width: 66ch;
+      color: var(--ink);
+      font-size: 15.5px;
+    }
+
+    .fact-strip {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .fact-item strong {
+      display: block;
+      font-size: 18px;
+      color: var(--plum-700);
+    }
+
+    .fact-item span {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 540px;
+    }
+
+    th, td {
+      padding: 13px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-soft);
+      font-size: 14.5px;
+      line-height: 1.45;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--plum-700);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover td {
+      background: #FAF8FC;
+    }
+
+    .pipeline-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .stage-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--plum-700);
+      border-radius: 6px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .stage-box.stage-final {
+      border-top-color: var(--rust-700);
+    }
+
+    .stage-box h3 {
+      font-size: 16.5px;
+      color: var(--plum-900);
+      line-height: 1.3;
+    }
+
+    .tool-tag {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--surface-subtle);
+      color: var(--plum-700);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 4px;
+    }
+
+    .stage-final .tool-tag {
+      background: var(--rust-soft);
+      color: var(--rust-700);
+    }
+
+    .stage-box p {
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    .grid-2x2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .benefit-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--plum-700);
+      border-radius: 6px;
+      padding: 22px 24px;
+    }
+
+    .benefit-panel h3 {
+      font-size: 17.5px;
+      color: var(--plum-900);
+      margin-bottom: 8px;
+    }
+
+    .benefit-panel p {
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 58ch;
+    }
+
+    .zone-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .zone-btn {
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+      transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+    }
+
+    .zone-btn[aria-pressed="true"] {
+      background: var(--plum-700);
+      border-color: var(--plum-700);
+      color: #FFFFFF;
+    }
+
+    .zone-btn[data-tier="teknik"][aria-pressed="true"] {
+      background: var(--rust-700);
+      border-color: var(--rust-700);
+    }
+
+    .blueprint-frame {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 16px;
+      overflow-x: auto;
+    }
+
+    .blueprint-frame svg {
+      width: 100%;
+      height: auto;
+      min-width: 760px;
+      display: block;
+    }
+
+    .blueprint-frame svg [data-zone] {
+      transition: opacity 150ms ease;
+    }
+
+    .blueprint-frame[data-filter="ana"] svg [data-zone]:not([data-zone="ana"]),
+    .blueprint-frame[data-filter="teknik"] svg [data-zone]:not([data-zone="teknik"]) {
+      opacity: 0.2;
+    }
+
+    .tier-table td.dimmed,
+    .tier-table th.dimmed {
+      opacity: 0.38;
+    }
+
+    .units-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .unit-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+    }
+
+    .unit-item h3 {
+      font-size: 15px;
+      color: var(--plum-700);
+      margin-bottom: 4px;
+    }
+
+    .unit-item p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .field-group {
+      margin-bottom: 16px;
+    }
+
+    .field-group label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .field-group input,
+    .field-group select,
+    .field-group textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 14.5px;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px 12px;
+    }
+
+    .field-group textarea {
+      resize: vertical;
+      min-height: 88px;
+    }
+
+    footer {
+      background: var(--plum-900);
+      color: #D8CBE2;
+      padding: 32px 0;
+      font-size: 14px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .contact-grid > *,
+    .split-2 > *,
+    .hero-grid > * {
+      min-width: 0;
+    }
+
+    @media (max-width: 1100px) {
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid,
+      .split-2,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .pipeline-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .brand-divider,
+      .brand-title,
+      .topbar-inner > .btn {
+        display: none;
+      }
+      .btn {
+        white-space: normal;
+      }
+      .pipeline-grid,
+      .grid-2x2,
+      .units-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#ust" class="brand-lockup">
+        <img src="assets/sahinkaya-logo-plum.png" alt="Özel Şahinkaya Eğitim Kurumları">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-title">STEM Racing Takımı</span>
+      </a>
+      <nav aria-label="Sayfa bölümleri">
+        <ul class="nav-links">
+          <li><a href="#yarisma">Yarışma</a></li>
+          <li><a href="#uretim">İmalat</a></li>
+          <li><a href="#kademeler">Kademeler</a></li>
+          <li><a href="#yerlesim">Logo Yerleşimi</a></li>
+          <li><a href="#butce">Bütçe</a></li>
+          <li><a href="#ekip">Okul ve Birimler</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary" href="Sahinkaya_Fen_Lisesi_STEM_Racing_Sponsorluk_Dosyasi.pdf" download>PDF Dosyasını İndir</a>
+    </div>
+  </header>
+
+  <main id="ust">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-institution">Özel Şahinkaya Fen Lisesi (Academy Kampüs, Bursa)</p>
+          <h1>2026-2027 Sezonu Kurumsal Sponsorluk ve Teknik İş Birliği Dosyası</h1>
+          <p class="hero-lead">
+            Beş kişilik lise ekibimizle Autodesk Fusion üzerinde 3 boyutlu tasarladığımız, CFD akış analiziyle doğruladığımız ve CNC tezgahta üreteceğimiz minyatür yarış aracımızla 17 Nisan 2027 Türkiye Ulusal Turnuvası'na hazırlanıyoruz.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="Sahinkaya_Fen_Lisesi_STEM_Racing_Sponsorluk_Dosyasi.pdf" download>Sponsorluk Dosyası (PDF)</a>
+            <a class="btn btn-outline-light" href="Sahinkaya_Fen_Lisesi_STEM_Racing_Sponsorluk_Sunumu.pptx" download>Sunum Dosyası (PPTX)</a>
+            <a class="btn btn-outline-light" href="#iletisim">15 Dakikalık Görüşme Planla</a>
+          </div>
+        </div>
+
+        <aside class="spec-sheet" aria-label="Sezon özet bilgileri">
+          <div class="spec-sheet-header">
+            <span>2026-2027 Sezon Künyesi</span>
+            <img src="assets/stem-racing-tr-logo.png" alt="STEM Racing Türkiye">
+          </div>
+          <dl class="spec-dl">
+            <div class="spec-row">
+              <dt>Ulusal Turnuva Tarihi</dt>
+              <dd class="mono">17 Nisan 2027</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Turnuva Merkezi</dt>
+              <dd>İzmir Yaşar Üniversitesi</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Kabul Edilen Kontenjan</dt>
+              <dd class="mono">En Fazla 25 Takım</dd>
+            </div>
+            <div class="spec-row">
+              <dt>CAD / İmalat Yöntemi</dt>
+              <dd>Autodesk Fusion + CNC + 3D Baskı</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Hedef Sezon Bütçesi</dt>
+              <dd class="mono">120.000 TL (Nakit veya Ayni)</dd>
+            </div>
+            <div class="spec-row">
+              <dt>İletişim E-postası</dt>
+              <dd class="mono">ilhanbroutin@gmail.com</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="block" id="yarisma">
+      <div class="container">
+        <div class="section-head">
+          <h2>STEM Racing Yarışması ve Ulusal Turnuva Yapısı</h2>
+          <p>Yalnızca hızlı bir araç üretmek yetmez; takımlar mühendislik raporu, bütçe yönetimi ve kurumsal sponsorluk kriterlerinden ayrı ayrı puanlanır.</p>
+        </div>
+
+        <div class="split-2">
+          <div class="panel prose">
+            <p>
+              Eski adıyla F1 in Schools olarak bilinen STEM Racing, 1999 yılında İngiltere'de sekiz okulla başladı; bugün 65'ten fazla ülkede 29.000'i aşkın okulda uygulanıyor ve bugüne dek iki milyondan fazla öğrenci yarışmada görev aldı.
+            </p>
+            <p>
+              Formula 1 yönetiminin yanı sıra Autodesk, Ansys ve kesici takım üreticisi Ceratizit tarafından desteklenen organizasyonda takımlar, 8 gramlık basınçlı gaz tüpüyle çalışan araçlarını 20 metrelik elektronik zamanlamalı pistte yarıştırır. Türkiye genelinde portföy ön elemesini geçen en fazla 25 takım İzmir'deki Ulusal Turnuva'ya davet edilir.
+            </p>
+            <div class="fact-strip">
+              <div class="fact-item">
+                <strong class="mono">55 - 75 km/sa</strong>
+                <span>20 metrelik pistte ulaşılan hız aralığı</span>
+              </div>
+              <div class="fact-item">
+                <strong class="mono">5 Ayrı Jüri</strong>
+                <span>Teknik kontrol, tasarım, girişimcilik, sunum ve pist</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width: 34%;">Değerlendirme Başlığı</th>
+                  <th>Hakem Heyetinin İncelediği Çıktılar</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Teknik Kontrol</strong></td>
+                  <td>Boyut, minimum kütle, tekerlek açıklığı ve güvenlik regülasyonlarına milimetrik uyum.</td>
+                </tr>
+                <tr>
+                  <td><strong>Mühendislik Portföyü</strong></td>
+                  <td>Autodesk Fusion CAD revizyonları, CFD akış analizleri ve CNC üretim tercihlerinin teknik raporu.</td>
+                </tr>
+                <tr>
+                  <td><strong>Girişimcilik ve Marka</strong></td>
+                  <td>Bütçe takibi, kurumsal sponsorluk ilişkileri, görsel kimlik ve İzmir pit alanı sergi standı.</td>
+                </tr>
+                <tr>
+                  <td><strong>Sözlü Jüri Sunumu</strong></td>
+                  <td>Tasarım kararlarının, imalat testlerinin ve finansal planın jüri karşısında savunulması.</td>
+                </tr>
+                <tr>
+                  <td><strong>Pist Performansı</strong></td>
+                  <td>Kalkış reaksiyon süresi ve 20 metrelik pistteki elektronik varış derecesi.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="uretim">
+      <div class="container">
+        <div class="section-head">
+          <h2>Tasarım, Analiz ve İmalat Süreci</h2>
+          <p>Takımımız hazır kit montajı yapmaz; Bursa imalat sanayisinde kullanılan tasarım ve talaşlı üretim adımlarını kural kitapçığı toleransları içinde kendisi uygular.</p>
+        </div>
+
+        <div class="pipeline-grid">
+          <article class="stage-box">
+            <h3>1. Parametrik CAD Modelleme</h3>
+            <span class="tool-tag mono">Autodesk Fusion</span>
+            <p>Kanat genişliği, aks açıklığı ve 8 gramlık gaz tüpü yuvası sınırlarına göre gövde geometrisini 3 boyutlu olarak modelliyoruz.</p>
+          </article>
+          <article class="stage-box">
+            <h3>2. Akışkanlar Dinamiği (CFD)</h3>
+            <span class="tool-tag mono">Sanal Rüzgar Tüneli</span>
+            <p>Sürüklenme katsayısını ve hava ayrılma bölgelerini simülasyonla ölçerek her tasarım revizyonunu veriye göre güncelliyoruz.</p>
+          </article>
+          <article class="stage-box">
+            <h3>3. CNC İşleme ve 3D Baskı</h3>
+            <span class="tool-tag mono">Talaşlı ve Eklemeli İmalat</span>
+            <p>Resmi model bloğunu CNC tezgahta işleyerek ana şasiyi çıkarıyor; kanatları 3D yazıcıyla üretip rulman montajını tamamlıyoruz.</p>
+          </article>
+          <article class="stage-box stage-final">
+            <h3>4. Kütle ve Pist Doğrulaması</h3>
+            <span class="tool-tag mono">4 - 6 Adet Prototip/Yarış Gövdesi</span>
+            <p>Minimum kütle sınırını, ağırlık merkezini ve yüzey boyasını doğruladıktan sonra yarış ve yedek araçları piste hazır hale getiriyoruz.</p>
+          </article>
+        </div>
+
+        <div class="grid-2x2" style="margin-top: 28px;">
+          <div class="benefit-panel">
+            <h3>Mühendislik Portföyünde Üretim Referansı</h3>
+            <p>CNC kesim, kalıp, malzeme veya 3D baskı desteği veren firmanın teknik katkısı, jüriye teslim edilen Mühendislik Portföyü'nde üretim çözüm ortağı olarak belgelenir.</p>
+          </div>
+          <div class="benefit-panel">
+            <h3>Ulusal Turnuva Sahasında Marka Görünürlüğü</h3>
+            <p>17 Nisan 2027'de İzmir'de yarışacak 25 seçilmiş takım, akademisyenler ve sektör jürisi önünde aracın üzerinde, pit standında ve formalarda logonuz yer alır.</p>
+          </div>
+          <div class="benefit-panel">
+            <h3>Mühendislik Adaylarıyla Erken Temas</h3>
+            <p>Fen lisesinde CAD çizimi ve üretim toleransı öğrenen 5 kişilik öğrenci ekibiyle fabrika ziyareti, teknik mentorluk ve staj bağı kurulur.</p>
+          </div>
+          <div class="benefit-panel">
+            <h3>Kurumsal İletişim İçin Doğrulanabilir İçerik</h3>
+            <p>Tezgah başı üretim kayıtları, test görüntüleri ve turnuva kapanış raporu, firmanızın kurumsal iletişim ve LinkedIn paylaşımları için yüksek çözünürlüklü olarak teslim edilir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="kademeler">
+      <div class="container">
+        <div class="section-head">
+          <h2>Resmi Sponsorluk Kademeleri ve Kurumsal Haklar</h2>
+          <p>Nakit bütçe katkısının yanı sıra CNC gövde işleme, 3D baskı, malzeme veya sergi standı üretimi üstlenen Bursa sanayi firmaları ilgili sponsorluk kademesinde yer alır.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="tier-table" id="tierTable">
+            <thead>
+              <tr>
+                <th style="width: 21%; background: #23092F;">Kapsam ve Haklar</th>
+                <th data-col="ana" style="width: 29%; background: #3D1152;">Ana Sponsor</th>
+                <th data-col="teknik" style="width: 28%; background: #C2410C;">Teknik ve Üretim Sponsoru</th>
+                <th data-col="destekci" style="width: 22%; background: #334155;">Destekçi Sponsor</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Kontenjan</strong></td>
+                <td data-col="ana"><strong>Yalnızca 1 Firma</strong></td>
+                <td data-col="teknik"><strong>Üretim kalemine göre 1 - 2 Firma</strong></td>
+                <td data-col="destekci"><strong>Çoklu Kontenjan</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Önerilen Katkı Bedeli</strong></td>
+                <td data-col="ana" class="mono" style="font-weight: 700; color: #3D1152;">60.000 TL</td>
+                <td data-col="teknik" style="font-weight: 700; color: #C2410C;">Ayni CNC / Malzeme veya 30.000 TL</td>
+                <td data-col="destekci" style="font-weight: 700;">15.000 TL (veya baskı / tekstil)</td>
+              </tr>
+              <tr>
+                <td><strong>Resmi Unvan Kullanımı</strong></td>
+                <td data-col="ana">Takım Ana Sponsoru</td>
+                <td data-col="teknik">Resmi Teknik ve Üretim Sponsoru</td>
+                <td data-col="destekci">Destekçi Sponsor</td>
+              </tr>
+              <tr>
+                <td><strong>Araç Üzeri Logo Alanı</strong></td>
+                <td data-col="ana">Üst gövde, burun üstü (A1) ve yan gövde (A2)</td>
+                <td data-col="teknik">Ön ve arka kanat plakaları (T1, T2)</td>
+                <td data-col="destekci" style="color: #4B5563;">Ana ve Teknik Sponsora ayrılmıştır</td>
+              </tr>
+              <tr>
+                <td><strong>Pit Sergi Standı</strong></td>
+                <td data-col="ana">Üst alınlık kuşağı ve ana pano (A3)</td>
+                <td data-col="teknik">Teknik partner panosu (T3)</td>
+                <td data-col="destekci" style="color: #4B5563;">Ana ve Teknik Sponsora ayrılmıştır</td>
+              </tr>
+              <tr>
+                <td><strong>Takım Forması (6 Kişi)</strong></td>
+                <td data-col="ana">Ön göğüs, sırt ve sol kol alanı (A4)</td>
+                <td data-col="teknik">Sağ kol logo alanı (T4)</td>
+                <td data-col="destekci" style="color: #4B5563;">Ana ve Teknik Sponsora ayrılmıştır</td>
+              </tr>
+              <tr>
+                <td><strong>Portföy ve Raporlama</strong></td>
+                <td data-col="ana">Portföy kapağı, tam sayfa tanıtım, sözlü sunum ve rapor</td>
+                <td data-col="teknik">Mühendislik portföyünde üretim referansı</td>
+                <td data-col="destekci">Web sitesi ve kapanış raporunda resmi teşekkür</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="yerlesim">
+      <div class="container">
+        <div class="section-head">
+          <h2>Araç, Pit Standı ve Forma Üzeri Temsili Marka Yerleşim Planı</h2>
+          <p>Bu şema temsili yerleşim önerisidir; kesin logo ölçüleri araç tasarımı tamamlandığında STEM Racing teknik regülasyonlarına göre netleşir.</p>
+        </div>
+
+        <div class="zone-controls" role="group" aria-label="Sponsor kademesine göre yerleşim bölgelerini filtrele">
+          <button type="button" class="zone-btn" data-tier="all" aria-pressed="true">Tüm Bölgeleri Göster</button>
+          <button type="button" class="zone-btn" data-tier="ana" aria-pressed="false">A1 - A4: Ana Sponsor</button>
+          <button type="button" class="zone-btn" data-tier="teknik" aria-pressed="false">T1 - T4: Teknik ve Üretim Sponsoru</button>
+        </div>
+
+        <div class="blueprint-frame" id="blueprintFrame" data-filter="all">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" role="img" aria-label="Araç gövdesi, pit standı ve takım forması temsili logo yerleşim şeması">
+            <defs>
+              <pattern id="bpgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ECEEF2" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect x="2" y="2" width="1196" height="536" rx="4" fill="#FFFFFF" stroke="#CFD4DC" stroke-width="1.5"/>
+            <rect x="14" y="14" width="1172" height="512" fill="url(#bpgrid)" stroke="#E2E6EC" stroke-width="1"/>
+
+            <rect x="28" y="26" width="730" height="488" fill="#FFFFFF" fill-opacity="0.94" stroke="#D5DAE1" stroke-width="1"/>
+            <text x="46" y="54" font-size="14" font-weight="700" fill="#23092F">Araç Gövdesi Üzeri Temsili Marka Yerleşim Planı (Üst ve Yan Görünüş)</text>
+            <line x1="46" y1="64" x2="740" y2="64" stroke="#E2E6EC" stroke-width="1"/>
+
+            <text x="46" y="90" font-size="11.5" font-weight="600" fill="#4B5563">Üst Görünüş (Regülasyon tam boy sınırı: 170 - 210 mm)</text>
+            <line x1="70" y1="168" x2="710" y2="168" stroke="#9AA3B2" stroke-width="1" stroke-dasharray="10,5,2,5"/>
+
+            <path d="M 140 152 L 245 144 L 315 124 L 545 124 L 610 138 L 655 144 L 655 192 L 610 198 L 545 212 L 315 212 L 245 192 L 140 184 Z" fill="#FAF9FB" stroke="#1E2430" stroke-width="2"/>
+            <rect x="498" y="150" width="144" height="36" rx="6" fill="#FFFFFF" stroke="#6E7787" stroke-width="1.2" stroke-dasharray="5,4"/>
+            <text x="570" y="172" text-anchor="middle" font-size="10" fill="#4B5563">8g Gaz Tüpü Yatağı</text>
+
+            <rect x="188" y="96" width="56" height="24" rx="4" fill="#1E2430"/>
+            <rect x="188" y="216" width="56" height="24" rx="4" fill="#1E2430"/>
+            <rect x="556" y="94" width="62" height="26" rx="4" fill="#1E2430"/>
+            <rect x="556" y="216" width="62" height="26" rx="4" fill="#1E2430"/>
+
+            <g data-zone="teknik">
+              <path d="M 105 112 L 152 122 L 152 214 L 105 224 Z" fill="#FFF3ED" stroke="#C2410C" stroke-width="1.8"/>
+              <circle cx="128" cy="168" r="13" fill="#C2410C"/>
+              <text x="128" y="172" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">T1</text>
+              <rect x="646" y="110" width="44" height="116" rx="2" fill="#FFF3ED" stroke="#C2410C" stroke-width="1.8"/>
+              <circle cx="668" cy="168" r="13" fill="#C2410C"/>
+              <text x="668" y="172" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">T2</text>
+            </g>
+
+            <g data-zone="ana">
+              <path d="M 164 155 L 250 148 L 318 130 L 484 130 L 484 206 L 318 206 L 250 188 L 164 181 Z" fill="#EFE6F4" stroke="#3D1152" stroke-width="1.8"/>
+              <circle cx="388" cy="168" r="14" fill="#3D1152"/>
+              <text x="388" y="172" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">A1</text>
+              <circle cx="222" cy="168" r="13" fill="#3D1152"/>
+              <text x="222" y="172" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">A1</text>
+            </g>
+
+            <line x1="105" y1="260" x2="690" y2="260" stroke="#6E7787" stroke-width="1"/>
+            <line x1="105" y1="252" x2="105" y2="268" stroke="#6E7787" stroke-width="1"/>
+            <line x1="690" y1="252" x2="690" y2="268" stroke="#6E7787" stroke-width="1"/>
+            <text x="397" y="255" text-anchor="middle" font-size="10" font-family="IBM Plex Mono, Consolas, monospace" fill="#334155">CNC işlenmiş resmi model blok (170 - 210 mm)</text>
+
+            <text x="46" y="302" font-size="11.5" font-weight="600" fill="#4B5563">Yan Profil Görünüşü (Temsili)</text>
+            <line x1="80" y1="442" x2="715" y2="442" stroke="#1E2430" stroke-width="1.5"/>
+            <path d="M 105 426 L 165 426 L 185 402 L 305 384 L 395 348 L 575 348 L 642 365 L 648 320 L 688 320 L 688 424 L 105 426 Z" fill="#FAF9FB" stroke="#1E2430" stroke-width="2"/>
+
+            <g data-zone="ana">
+              <path d="M 315 388 L 405 358 L 548 358 L 548 416 L 315 416 Z" fill="#EFE6F4" stroke="#3D1152" stroke-width="1.8"/>
+              <text x="432" y="392" text-anchor="middle" font-size="11" font-weight="700" fill="#3D1152">A2: Ana Sponsor Yan Gövde</text>
+            </g>
+
+            <g data-zone="teknik">
+              <rect x="646" y="322" width="40" height="58" fill="#FFF3ED" stroke="#C2410C" stroke-width="1.6"/>
+              <text x="666" y="355" text-anchor="middle" font-size="10.5" font-weight="700" fill="#C2410C">T2</text>
+              <rect x="106" y="408" width="48" height="18" fill="#FFF3ED" stroke="#C2410C" stroke-width="1.6"/>
+              <text x="130" y="421" text-anchor="middle" font-size="9.5" font-weight="700" fill="#C2410C">T1</text>
+            </g>
+
+            <circle cx="216" cy="418" r="24" fill="#1E2430"/>
+            <circle cx="216" cy="418" r="11" fill="#E2E6EC"/>
+            <circle cx="586" cy="416" r="26" fill="#1E2430"/>
+            <circle cx="586" cy="416" r="12" fill="#E2E6EC"/>
+
+            <rect x="774" y="26" width="398" height="248" fill="#FFFFFF" fill-opacity="0.96" stroke="#D5DAE1" stroke-width="1"/>
+            <text x="792" y="54" font-size="14" font-weight="700" fill="#23092F">Pit Sergi Standı ve Takım Forması</text>
+            <line x1="792" y1="64" x2="1154" y2="64" stroke="#E2E6EC" stroke-width="1"/>
+
+            <rect x="796" y="80" width="168" height="168" fill="#FAF9FB" stroke="#334155" stroke-width="1.6"/>
+            <g data-zone="ana">
+              <rect x="804" y="88" width="152" height="32" fill="#3D1152"/>
+              <text x="880" y="108" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">A3: Pit Standı Alınlık</text>
+              <rect x="902" y="166" width="54" height="34" fill="#EFE6F4" stroke="#3D1152" stroke-width="1.2"/>
+              <text x="929" y="187" text-anchor="middle" font-size="9.5" font-weight="700" fill="#3D1152">A3</text>
+            </g>
+            <rect x="804" y="128" width="92" height="72" fill="#F1F4F9" stroke="#9AA3B2" stroke-width="1"/>
+            <text x="850" y="160" text-anchor="middle" font-size="9.5" fill="#334155">Teknik Sunum</text>
+            <text x="850" y="174" text-anchor="middle" font-size="9.5" fill="#334155">Ekran ve Portföy</text>
+            <g data-zone="teknik">
+              <rect x="902" y="128" width="54" height="34" fill="#FFF3ED" stroke="#C2410C" stroke-width="1.2"/>
+              <text x="929" y="149" text-anchor="middle" font-size="9.5" font-weight="700" fill="#C2410C">T3</text>
+            </g>
+            <rect x="804" y="208" width="152" height="32" fill="#EFE6F4" stroke="#3D1152" stroke-width="1"/>
+            <text x="880" y="228" text-anchor="middle" font-size="9.5" font-weight="600" fill="#3D1152">Yarış Aracı Sergi Tezgahı</text>
+            <text x="880" y="264" text-anchor="middle" font-size="10" fill="#4B5563">İzmir Ulusal Turnuva Sergisi</text>
+
+            <path d="M 1026 86 L 1054 80 L 1086 80 L 1114 86 L 1146 116 L 1128 142 L 1110 128 L 1110 236 L 1030 236 L 1030 128 L 1012 142 L 994 116 Z" fill="#FAF9FB" stroke="#1E2430" stroke-width="1.8"/>
+            <g data-zone="ana">
+              <rect x="1040" y="124" width="60" height="24" rx="2" fill="#3D1152"/>
+              <text x="1070" y="140" text-anchor="middle" font-size="9.5" font-weight="700" fill="#FFFFFF">A4 Göğüs</text>
+              <rect x="1115" y="110" width="22" height="16" rx="2" fill="#3D1152"/>
+              <text x="1126" y="121" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FFFFFF">A4</text>
+            </g>
+            <g data-zone="teknik">
+              <rect x="1003" y="110" width="22" height="16" rx="2" fill="#C2410C"/>
+              <text x="1014" y="121" text-anchor="middle" font-size="8.5" font-weight="700" fill="#FFFFFF">T4</text>
+            </g>
+            <text x="1070" y="108" text-anchor="middle" font-size="8.5" fill="#4B5563">Okul Logosu</text>
+            <text x="1070" y="264" text-anchor="middle" font-size="10" fill="#4B5563">6 Kişilik Resmi Takım Forması</text>
+
+            <rect x="774" y="288" width="398" height="226" fill="#FFFFFF" fill-opacity="0.97" stroke="#D5DAE1" stroke-width="1"/>
+            <text x="792" y="314" font-size="13" font-weight="700" fill="#23092F">Önerilen Marka Yerleşim Alanları</text>
+            <line x1="792" y1="323" x2="1154" y2="323" stroke="#E2E6EC" stroke-width="1"/>
+
+            <g data-zone="ana">
+              <rect x="792" y="342" width="14" height="14" rx="2" fill="#3D1152"/>
+              <text x="816" y="353" font-size="11.5" font-weight="700" fill="#1E2430">A1 - A4: Ana Sponsor (Tek Firma)</text>
+              <text x="816" y="371" font-size="10.5" fill="#4B5563">Üst gövde, burun üst yüzeyi, yan sidepod, pit alınlığı</text>
+              <text x="816" y="387" font-size="10.5" fill="#4B5563">ve ana pano, forma göğüs/sırt/sol kol ve portföy sayfası</text>
+            </g>
+            <g data-zone="teknik">
+              <rect x="792" y="410" width="14" height="14" rx="2" fill="#C2410C"/>
+              <text x="816" y="421" font-size="11.5" font-weight="700" fill="#1E2430">T1 - T4: Teknik ve Üretim Sponsoru</text>
+              <text x="816" y="439" font-size="10.5" fill="#4B5563">Ön ve arka kanat plakaları, pit teknik panosu,</text>
+              <text x="816" y="455" font-size="10.5" fill="#4B5563">forma sağ kol alanı ve mühendislik portföyü referansı</text>
+            </g>
+            <text x="792" y="492" font-size="9.5" font-family="IBM Plex Mono, Consolas, monospace" fill="#6E7787">Temsili yerleşim taslağıdır; kesin ölçüler araç tasarımına</text>
+            <text x="792" y="505" font-size="9.5" font-family="IBM Plex Mono, Consolas, monospace" fill="#6E7787">ve STEM Racing teknik regülasyonlarına göre netleşir.</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="butce">
+      <div class="container">
+        <div class="section-head">
+          <h2>Tahmini Sezon Bütçesi ve Çalışma Takvimi</h2>
+          <p>Nakit katkılar doğrudan takım bütçesine aktarılır; üretim veya malzeme kalemlerini kendi bünyesinde karşılamak isteyen sanayi kuruluşları ayni sponsor olabilir.</p>
+        </div>
+
+        <div class="split-2">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Gider Başlığı</th>
+                  <th>Kapsadığı Kalemler</th>
+                  <th style="text-align: right;">Tahmini Tutar</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Kayıt ve Resmi Set</strong></td>
+                  <td>Turnuva katılım ücreti, resmi model bloklar, 8g gaz tüpleri, tekerlek-aks seti</td>
+                  <td class="mono" style="text-align: right; font-weight: 600;">35.000 TL</td>
+                </tr>
+                <tr>
+                  <td><strong>CNC, 3D Baskı ve Boya</strong></td>
+                  <td>4-6 adet test/yarış gövdesi CNC kesimi, kanat baskısı, rulman ve boya</td>
+                  <td class="mono" style="text-align: right; font-weight: 600;">30.000 TL</td>
+                </tr>
+                <tr>
+                  <td><strong>Pit Standı ve Basım</strong></td>
+                  <td>İzmir sergi standı kurulumu, teknik/girişimcilik portföy baskıları, 6 adet forma</td>
+                  <td class="mono" style="text-align: right; font-weight: 600;">25.000 TL</td>
+                </tr>
+                <tr>
+                  <td><strong>Ulaşım ve Konaklama</strong></td>
+                  <td>17 Nisan 2027 İzmir Ulusal Turnuvası için 6 kişilik ulaşım ve konaklama</td>
+                  <td class="mono" style="text-align: right; font-weight: 600;">30.000 TL</td>
+                </tr>
+                <tr style="background: #F3ECF7;">
+                  <td><strong style="color: #23092F;">Toplam Hedef Bütçe</strong></td>
+                  <td style="color: #23092F;">2026-2027 Türkiye Ulusal Turnuvası tam sezon hazırlığı</td>
+                  <td class="mono" style="text-align: right; font-weight: 700; color: #3D1152;">120.000 TL</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width: 34%;">Dönem</th>
+                  <th>Tamamlanacak Aşamalar</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono" style="font-weight: 600; color: #3D1152;">Aralık 2026 - Ocak 2027</td>
+                  <td>5 Ocak 2027 son başvuru tarihine kadar resmi takım kaydı, sponsorluk anlaşmaları ve ilk CAD gövde çizimleri.</td>
+                </tr>
+                <tr>
+                  <td class="mono" style="font-weight: 600; color: #3D1152;">Ocak - Şubat 2027</td>
+                  <td>CFD akış analizleri, gövde revizyonları ve ilk prototipin CNC tezgahta işlenerek kütle testine alınması.</td>
+                </tr>
+                <tr>
+                  <td class="mono" style="font-weight: 600; color: #3D1152;">Mart 2027</td>
+                  <td>Yarış ve yedek araçların imalatı, kurumsal logo uygulamaları, takım formaları ve İzmir pit sergi standı hazırlığı.</td>
+                </tr>
+                <tr>
+                  <td class="mono" style="font-weight: 600; color: #3D1152;">17 Nisan 2027</td>
+                  <td>İzmir Yaşar Üniversitesi Ulusal Turnuvası; ay sonunda tüm destekçi firmalara görsel ve finansal kapanış raporunun teslimi.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="ekip">
+      <div class="container">
+        <div class="section-head">
+          <h2>Okul Yapısı ve Takım Çalışma Birimleri</h2>
+          <p>Özel Şahinkaya Fen Lisesi (Bursa) öğrencilerinden oluşan 5 kişilik ekibimiz ilk sezon hazırlığını danışman öğretmen rehberliğinde yürütüyor.</p>
+        </div>
+
+        <div class="split-2">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width: 38%;">Başlık</th>
+                  <th>Bilgi</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Okul</strong></td><td>Özel Şahinkaya Fen Lisesi</td></tr>
+                <tr><td><strong>Kampüs ve Şehir</strong></td><td>Academy Kampüs, Bursa</td></tr>
+                <tr><td><strong>Kadro Yapısı</strong></td><td>5 Fen Lisesi Öğrencisi ve 1 Danışman Öğretmen</td></tr>
+                <tr><td><strong>Tasarım Altyapısı</strong></td><td>Autodesk Fusion (3B CAD) ve CFD akış analizi</td></tr>
+                <tr><td><strong>İletişim E-postası</strong></td><td class="mono"><a href="mailto:ilhanbroutin@gmail.com" style="color: var(--plum-700); text-decoration: none;">ilhanbroutin@gmail.com</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="units-grid">
+            <div class="unit-item">
+              <h3>Proje Yönetimi</h3>
+              <p>İş takvimi, teknik regülasyon uyumu ve teslim tarihlerinin kontrolü.</p>
+            </div>
+            <div class="unit-item">
+              <h3>Tasarım Mühendisliği</h3>
+              <p>Autodesk Fusion üzerinde 3B gövde, kanat ve gaz haznesi modellemesi.</p>
+            </div>
+            <div class="unit-item">
+              <h3>Üretim Mühendisliği</h3>
+              <p>CNC işleme hazırlığı, 3D baskı kanat imalatı, rulman ve yüzey montajı.</p>
+            </div>
+            <div class="unit-item">
+              <h3>Finans Yönetimi</h3>
+              <p>Sezon bütçesi, tedarikçi teklifleri ve harcama belgelerinin takibi.</p>
+            </div>
+            <div class="unit-item">
+              <h3>Grafik Tasarım</h3>
+              <p>Araç giydirme, pit sergi standı ve jüri portföy mizanpajı.</p>
+            </div>
+            <div class="unit-item">
+              <h3>Sponsorluk ve Pazarlama</h3>
+              <p>Sanayi görüşmeleri, kurumsal iletişim ve turnuva sonu raporlama.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="iletisim" style="border-bottom: none;">
+      <div class="container">
+        <div class="section-head">
+          <h2>İletişim ve Görüşme Talebi</h2>
+          <p>Firmanızın nakit sponsorluk veya CNC/üretim desteği kapsamında projede yer almasını görüşmek üzere, tesisinizde ya da çevrim içi ortamda 15 dakikalık bir tanışma toplantısı talep ediyoruz.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="panel">
+            <h3 style="font-size: 18px; color: var(--plum-900); margin-bottom: 14px;">Kurumsal İletişim Bilgileri</h3>
+            <dl class="spec-dl" style="color: var(--ink);">
+              <div class="spec-row" style="border-color: var(--border-soft);">
+                <dt style="color: var(--muted);">Kurum</dt>
+                <dd style="color: var(--ink);">Özel Şahinkaya Fen Lisesi (Academy Kampüs, Bursa)</dd>
+              </div>
+              <div class="spec-row" style="border-color: var(--border-soft);">
+                <dt style="color: var(--muted);">E-posta</dt>
+                <dd class="mono"><a href="mailto:ilhanbroutin@gmail.com" style="color: var(--plum-700); text-decoration: none;">ilhanbroutin@gmail.com</a></dd>
+              </div>
+              <div class="spec-row" style="border-color: var(--border-soft);">
+                <dt style="color: var(--muted);">Takım Yapısı</dt>
+                <dd style="color: var(--ink);">5 Fen Lisesi Öğrencisi ve 1 Danışman Öğretmen</dd>
+              </div>
+              <div class="spec-row">
+                <dt style="color: var(--muted);">Hedef Turnuva</dt>
+                <dd style="color: var(--ink);">17 Nisan 2027, İzmir Yaşar Üniversitesi</dd>
+              </div>
+            </dl>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px;">
+              <a class="btn btn-primary" href="mailto:ilhanbroutin@gmail.com?subject=%C5%9Eahinkaya%20Fen%20Lisesi%20STEM%20Racing%20Sponsorluk%20G%C3%B6r%C3%BC%C5%9Fmesi">E-posta Gönder</a>
+              <a class="btn btn-outline" href="Sahinkaya_Fen_Lisesi_STEM_Racing_Sponsorluk_Dosyasi.pdf" download>PDF İndir</a>
+              <a class="btn btn-outline" href="Sahinkaya_Fen_Lisesi_STEM_Racing_Sponsorluk_Sunumu.pptx" download>PPTX İndir</a>
+            </div>
+          </div>
+
+          <form class="panel" id="meetingForm">
+            <h3 style="font-size: 18px; color: var(--plum-900); margin-bottom: 6px;">Hızlı E-posta Taslağı Oluştur</h3>
+            <p style="font-size: 13.5px; color: var(--muted); margin-bottom: 16px;">Bilgileri seçtiğinizde e-posta uygulamanızda resmi görüşme mesajı hazır olarak açılır.</p>
+
+            <div class="field-group">
+              <label for="companyName">Firma Adı</label>
+              <input type="text" id="companyName" name="companyName" placeholder="Örn: Bursa Kalıp ve Makine San. Tic. A.Ş." required>
+            </div>
+
+            <div class="field-group">
+              <label for="supportType">İlgilenilen İş Birliği Modeli</label>
+              <select id="supportType" name="supportType">
+                <option value="Ana Sponsorluk (60.000 TL)">Ana Sponsorluk (Tek Kontenjan - 60.000 TL)</option>
+                <option value="Teknik ve Üretim Sponsorluğu (CNC / 3D Baskı / Malzeme)">Teknik ve Üretim Sponsorluğu (CNC İşleme / Malzeme / 30.000 TL)</option>
+                <option value="Destekçi Sponsorluk (15.000 TL veya Baskı/Tekstil)">Destekçi Sponsorluk (15.000 TL veya Baskı / Tekstil)</option>
+                <option value="Genel Tanışma Toplantısı">Önce kapsamı dinlemek üzere 15 dk tanışma görüşmesi</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="meetingNote">Notunuz veya Uygun Gün/Saat (İsteğe Bağlı)</label>
+              <textarea id="meetingNote" name="meetingNote" placeholder="Örn: Önümüzdeki hafta Çarşamba günü fabrikamızda veya çevrim içi görüşebiliriz."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">E-posta Uygulamasında Görüşme Talebini Aç</button>
+            <p id="formFeedback" style="display: none; margin-top: 10px; font-size: 13px; color: var(--plum-700); font-weight: 500;" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>Özel Şahinkaya Fen Lisesi | STEM Racing Takımı (2026-2027 Sezonu, Bursa)</div>
+      <div>Resmi Yarışma Bilgisi: <a href="https://www.stemracing.com/" target="_blank" rel="noopener">stemracing.com</a> | <a href="https://stemracing.tr/" target="_blank" rel="noopener">stemracing.tr</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.zone-btn');
+      const frame = document.getElementById('blueprintFrame');
+      const tableCols = document.querySelectorAll('#tierTable [data-col]');
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const tier = btn.getAttribute('data-tier');
+          buttons.forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          frame.setAttribute('data-filter', tier);
+          tableCols.forEach(function (cell) {
+            if (tier === 'all' || cell.getAttribute('data-col') === tier) {
+              cell.classList.remove('dimmed');
+            } else {
+              cell.classList.add('dimmed');
+            }
+          });
+        });
+      });
+
+      const form = document.getElementById('meetingForm');
+      const feedback = document.getElementById('formFeedback');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const company = document.getElementById('companyName').value.trim() || 'Kurumsal Firma';
+        const tier = document.getElementById('supportType').value;
+        const note = document.getElementById('meetingNote').value.trim();
+
+        const subject = encodeURIComponent(company + ' | Şahinkaya Fen Lisesi STEM Racing Sponsorluk Görüşmesi');
+        const lines = [
+          'Merhaba,',
+          '',
+          company + ' adına Özel Şahinkaya Fen Lisesi STEM Racing Takımı 2026-2027 sponsorluk dosyanızı inceledik.',
+          'İlgilendiğimiz başlık: ' + tier
+        ];
+        if (note) {
+          lines.push('Notumuz: ' + note);
+        }
+        lines.push('', '15 dakikalık kısa bir görüşme için uygun zamanları paylaşmanızı rica ederiz.');
+        const body = encodeURIComponent(lines.join('\n'));
+
+        feedback.style.display = 'block';
+        feedback.textContent = 'E-posta taslağı ilhanbroutin@gmail.com adresine yönlendiriliyor.';
+        window.location.href = 'mailto:ilhanbroutin@gmail.com?subject=' + subject + '&body=' + body;
+      });
+    })();
+  </script>
+</body>
+</html>
