@@ -451,6 +451,61 @@
       gap: 18px;
     }
 
+    .identity-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .identity-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--plum-700);
+      border-radius: 6px;
+      padding: 22px 24px;
+    }
+
+    .identity-card.accent-rust {
+      border-top-color: var(--rust-700);
+    }
+
+    .identity-card h3 {
+      font-size: 18px;
+      color: var(--plum-900);
+      margin-bottom: 10px;
+    }
+
+    .identity-card p {
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 60ch;
+    }
+
+    .goal-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .goal-list li {
+      font-size: 14.5px;
+      color: var(--muted);
+      padding-left: 16px;
+      position: relative;
+      line-height: 1.5;
+    }
+
+    .goal-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      background: var(--rust-700);
+    }
+
     .benefit-panel {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -721,6 +776,7 @@
       }
       .pipeline-grid,
       .grid-3,
+      .identity-grid,
       .units-grid {
         grid-template-columns: 1fr;
       }
@@ -738,12 +794,12 @@
       </a>
       <nav aria-label="Sayfa bölümleri">
         <ul class="nav-links">
+          <li><a href="#biz-kimiz">Biz Kimiz</a></li>
           <li><a href="#yarisma">Yarışma</a></li>
           <li><a href="#uretim">İmalat</a></li>
           <li><a href="#kademeler">Kademeler</a></li>
           <li><a href="#yerlesim">Logo Yerleşimi</a></li>
           <li><a href="#butce">Bütçe</a></li>
-          <li><a href="#ekip">Okul ve Birimler</a></li>
           <li><a href="#iletisim">İletişim</a></li>
         </ul>
       </nav>
@@ -758,7 +814,7 @@
           <p class="hero-institution">Özel Şahinkaya Fen Lisesi (Academy Kampüs, Bursa)</p>
           <h1>2026-2027 Sezonu Kurumsal Sponsorluk ve Teknik İş Birliği Sunumu</h1>
           <p class="hero-lead">
-            Beş kişilik lise ekibimizle Autodesk Fusion üzerinde 3 boyutlu tasarladığımız, CFD akış analiziyle doğruladığımız ve CNC tezgahta üreteceğimiz minyatür yarış aracımızla 17 Nisan 2027 Türkiye Ulusal Turnuvası'na hazırlanıyoruz.
+            Beş kişilik lise ekibimizle Autodesk Fusion üzerinde 3 boyutlu tasarlayacağımız, CFD akış analiziyle doğrulayacağımız ve CNC tezgahta üreteceğimiz minyatür yarış aracımızla 17 Nisan 2027 Türkiye Ulusal Turnuvası'na hazırlanıyoruz.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="Sahinkaya_Fen_Lisesi_STEM_Racing_Sponsorluk_Dosyasi.pdf" download>Sponsorluk Dosyası (PDF)</a>
@@ -802,10 +858,46 @@
       </div>
     </section>
 
+    <section class="block" id="biz-kimiz">
+      <div class="container">
+        <div class="section-head">
+          <h2>Biz Kimiz, Misyonumuz, Vizyonumuz ve Hedeflerimiz</h2>
+          <p>Özel Şahinkaya Fen Lisesi bünyesinde kurulan ekibimizin çıkış noktası, çalışma ilkesi ve 2026-2027 sezon hedefleri.</p>
+        </div>
+
+        <div class="identity-grid">
+          <article class="identity-card">
+            <h3>Biz Kimiz</h3>
+            <p>Özel Şahinkaya Fen Lisesi (Academy Kampüs, Bursa) öğrencilerinden oluşan beş kişilik lise ekibi ve bir danışman öğretmenden oluşan bir STEM Racing takımıyız. İlk sezonumuzda Autodesk Fusion ile 3 boyutlu tasarım, akış simülasyonu, CNC talaşlı imalat ve bütçe yönetimi süreçlerini birlikte yürütmek üzere bir araya geldik; Bursa'nın otomotiv ve makine sanayisiyle aynı teknik dili konuşan bir lise takımı olarak 17 Nisan 2027 İzmir Ulusal Turnuvası'na hazırlanıyoruz.</p>
+          </article>
+
+          <article class="identity-card">
+            <h3>Misyonumuz</h3>
+            <p>Yarışma kuralları içinde sıfırdan tasarlanan, analiz edilen ve CNC tezgahta üretilen bir yarış aracını yalnızca teorik çizimde bırakmamak; tasarım, mühendislik raporu, kurumsal sponsorluk ve ekip koordinasyonunu gerçek takvim ve bütçe sınırları altında uygulamalı biçimde öğrenmek.</p>
+          </article>
+
+          <article class="identity-card">
+            <h3>Vizyonumuz</h3>
+            <p>Özel Şahinkaya Fen Lisesi'nde tek sezonluk bir deneme yerine her yıl yeni öğrencilere devredilebilen kalıcı bir mühendislik takımı kültürü kurmak; Bursa sanayisiyle düzenli üretim iş birlikleri geliştirerek Türkiye'yi STEM Racing uluslararası finallerinde temsil edebilecek düzeye ulaşmak.</p>
+          </article>
+
+          <article class="identity-card accent-rust">
+            <h3>2026-2027 Hedeflerimiz</h3>
+            <ul class="goal-list">
+              <li>5 Ocak 2027 son başvuru tarihine kadar resmi takım kaydını ve kurumsal sponsorluk anlaşmalarını tamamlamak.</li>
+              <li>Teknik kontrol kurallarından ceza almadan geçen, 170 - 210 mm uzunluk sınırına uygun 2 özdeş CNC gövdeli yarış aracı ve test prototipleri üretmek.</li>
+              <li>17 Nisan 2027'de İzmir Yaşar Üniversitesi'nde düzenlenecek Türkiye Ulusal Turnuvası'na kabul edilen 25 takım arasında yer alıp Mühendislik ve Girişimcilik portföyleriyle pit sergisini eksiksiz sunmak.</li>
+              <li>Bursa'daki CNC, kalıp ve makine firmalarıyla sürdürülebilir teknik destek ve üretim ortaklığı kurmak.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="block" id="yarisma">
       <div class="container">
         <div class="section-head">
-          <h2>STEM Racing Yarışması ve Ulusal Turnuva Yapısı</h2>
+          <h2>STEM Racing Yarışması Tanıtımı</h2>
           <p>Yalnızca hızlı bir araç üretmek yetmez; takımlar mühendislik raporu, bütçe yönetimi ve kurumsal sponsorluk kriterlerinden ayrı ayrı puanlanır.</p>
         </div>
 
@@ -868,45 +960,45 @@
     <section class="block" id="uretim">
       <div class="container">
         <div class="section-head">
-          <h2>Tasarım, Analiz ve İmalat Süreci</h2>
-          <p>Takımımız hazır kit montajı yapmaz; Bursa imalat sanayisinde kullanılan tasarım ve talaşlı üretim adımlarını kural kitapçığı toleransları içinde kendisi uygular.</p>
+          <h2>Tasarım, Analiz ve İmalat Sürecinin Tanıtımı</h2>
+          <p>Takımımız hazır kit montajı yapmayacaktır; Bursa imalat sanayisinde uygulanan tasarım, simülasyon ve talaşlı üretim adımlarını teknik regülasyon sınırları içinde kendisi yürütecektir.</p>
         </div>
 
         <div class="pipeline-grid">
           <article class="stage-box">
             <h3>1. Parametrik CAD Modelleme</h3>
             <span class="tool-tag mono">Autodesk Fusion</span>
-            <p>Kanat genişliği, aks açıklığı ve 8 gramlık gaz tüpü yuvası sınırlarına göre gövde geometrisini 3 boyutlu olarak modelliyoruz.</p>
+            <p>Kural kitapçığındaki kanat genişliği, tekerlek açıklığı ve 8 gramlık gaz tüpü haznesi toleranslarına göre gövde geometrisini 3 boyutlu olarak modelleyeceğiz.</p>
           </article>
           <article class="stage-box">
             <h3>2. Akışkanlar Dinamiği (CFD)</h3>
             <span class="tool-tag mono">Sanal Rüzgar Tüneli</span>
-            <p>Sürüklenme katsayısını ve hava ayrılma bölgelerini simülasyonla ölçerek her tasarım revizyonunu veriye göre güncelliyoruz.</p>
+            <p>Sürüklenme katsayısını, bastırma kuvvetini ve hava ayrılma bölgelerini simülasyonla ölçeceğiz; her gövde revizyonunu analiz verisine göre güncelleyeceğiz.</p>
           </article>
           <article class="stage-box">
             <h3>3. CNC İşleme ve 3D Baskı</h3>
             <span class="tool-tag mono">Talaşlı ve Eklemeli İmalat</span>
-            <p>Resmi model bloğunu CNC tezgahta işleyerek ana şasiyi çıkarıyor; kanatları 3D yazıcıyla üretip rulman montajını tamamlıyoruz.</p>
+            <p>Resmi model bloğunu CNC tezgahta işleyerek ana şasiyi çıkarır; ön ve arka kanatları 3D yazıcıyla basıp düşük sürtünmeli rulman montajını tamamlayacağız.</p>
           </article>
           <article class="stage-box stage-final">
             <h3>4. Kütle ve Pist Doğrulaması</h3>
             <span class="tool-tag mono">4 - 6 Adet Prototip/Yarış Gövdesi</span>
-            <p>Minimum kütle sınırını, ağırlık merkezini ve yüzey boyasını doğruladıktan sonra yarış ve yedek araçları piste hazır hale getiriyoruz.</p>
+            <p>Minimum kütle sınırını, ağırlık merkezini ve yüzey boyasını kontrol ettikten sonra yarış ve yedek araçlarımızı basınçlı gaz kalkış testine alacağız.</p>
           </article>
         </div>
 
         <div class="grid-3" style="margin-top: 28px;">
           <div class="benefit-panel">
             <h3>Mühendislik Portföyünde Üretim Referansı</h3>
-            <p>CNC kesim, kalıp, malzeme veya 3D baskı desteği veren firmanın teknik katkısı, jüriye teslim edilen Mühendislik Portföyü'nde üretim çözüm ortağı olarak belgelenir.</p>
+            <p>CNC gövde kesimi, kalıp, malzeme veya 3D baskı desteği veren firmanın teknik katkısı, hakem heyetine sunulan resmi Mühendislik Portföyü'nde imalat çözüm ortağı olarak belgelenecektir.</p>
           </div>
           <div class="benefit-panel">
             <h3>İzmir Ulusal Turnuva Sahasında Görünürlük</h3>
-            <p>17 Nisan 2027'de Türkiye genelinden seçilen 25 lise takımı, akademisyenler ve sektör jürisi önünde aracın gövdesinde, pit sergi standında ve takım formalarında markanız yer alır.</p>
+            <p>17 Nisan 2027'de Türkiye genelinden seçilen 25 lise takımı, akademisyenler ve sektör jürisi önünde aracın gövdesinde, pit sergi standında ve takım formalarında markanız yer alacaktır.</p>
           </div>
           <div class="benefit-panel">
             <h3>Geleceğin Mühendislik Adaylarına Fırsat Tanıma</h3>
-            <p>Fen lisesinde Autodesk Fusion kullanan, teknik resim ve üretim toleransı öğrenen 5 kişilik öğrenci ekibiyle bağ kurulup mühendislik eğitimine destek verilir.</p>
+            <p>Fen lisesinde Autodesk Fusion kullanan, teknik resim ve üretim toleransı öğrenen 5 kişilik öğrenci ekibiyle bağ kurulup mühendislik eğitimine destek verilecektir.</p>
           </div>
         </div>
       </div>
@@ -923,7 +1015,7 @@
           <table class="tier-table" id="tierTable">
             <thead>
               <tr>
-                <th style="width: 26%; background: #23092F;">Kapsam ve Haklar</th>
+                <th style="width: 26%; background: #23092F;">Kapsam</th>
                 <th data-col="ana" style="width: 38%; background: #3D1152;">Ana Sponsor</th>
                 <th data-col="teknik" style="width: 36%; background: #C2410C;">Teknik ve Üretim Sponsoru</th>
               </tr>
